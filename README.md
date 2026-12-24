@@ -1,10 +1,7 @@
 # Hi, I'm Emilie (Em') 👋🏼
 
-I'm interested in programming languages as grammars you can run, and in systems small enough to hold in your head.
+I build storage engines, distributed systems and programming languages in Rust, small enough to hold in your head.
 
-Previously, data science student at AMSE.
-Before that, literature and linguistics — the human kind of grammar, and where it all started.
+I came to code from literature and linguistics, the human kind of grammar. I still take systems apart the same way, from the grammar of a language down to the syscall.
 
-I take systems apart and put them back together, from the grammar of a language down to the syscall. Rust, x86-64, and C++.
-
-I’m writing *Scripta manent*, a Rust book on key-value stores, to be published in French by D-BookeR in 2027: the data is a word until it is written down.
+📖 I'm writing *Scripta manent*, a Rust book on key-value stores, to be published in French by D-BookeR in 2027.
